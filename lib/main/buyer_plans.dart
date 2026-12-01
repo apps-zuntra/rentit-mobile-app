@@ -34,7 +34,7 @@ const Color kOrange = Color(0xFFEA580C);
 const Color kOrangeTint = Color(0xFFFFF7ED);
 const Color kRed = Color(0xFFDC2626);
 
-const String _kBase = "https://rentit-backend-omega.vercel.app";
+const String _kBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 // ── Plan data ─────────────────────────────────────────────────────────────────
 class _PlanFeature {

@@ -11,7 +11,7 @@ class PGAdditionalDetails extends StatefulWidget {
 }
 
 class _PGAdditionalDetailsState extends State<PGAdditionalDetails> {
-  final String API_BASE = "https://rentit-backend-omega.vercel.app";
+  final String API_BASE = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   String laundry = "";
   String cleaning = "";

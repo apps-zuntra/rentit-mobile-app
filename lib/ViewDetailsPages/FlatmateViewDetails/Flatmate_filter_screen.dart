@@ -314,7 +314,7 @@ class _FiltersWidgetState extends State<_FiltersWidget> {
       final userId = prefs.getInt("userId");
       if (userId == null) return;
       await http.post(
-        Uri.parse("https://rentit-backend-omega.vercel.app/preferences"),
+        Uri.parse("https://rentitbackend-production-5e229ee1.up.railway.app/preferences"),
         headers: {"Content-Type": "application/json"},
         body: jsonEncode({
           "userId": userId,

@@ -11,7 +11,7 @@ class OfficeSpacePropertydetails extends StatefulWidget {
 
 class _OfficeSpacePropertydetailsState
     extends State<OfficeSpacePropertydetails> {
-  final String baseUrl = "https://rentit-backend-omega.vercel.app";
+  final String baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   final dio = Dio();
 

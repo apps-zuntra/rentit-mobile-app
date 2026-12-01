@@ -8,7 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 //  CONSTANTS
 // -----------------------------------------------------------------------------
 
-const String kBaseUrl = "https://rentit-backend-omega.vercel.app";
+const String kBaseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 // -----------------------------------------------------------------------------
 //  ENUMS

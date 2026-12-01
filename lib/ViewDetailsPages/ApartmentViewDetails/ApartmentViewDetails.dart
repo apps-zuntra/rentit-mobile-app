@@ -22,7 +22,7 @@ import 'package:rentit/feature/like/provider/like_provider.dart';
 // ─────────────────────────────────────────────────────────────────────────────
 //  CONSTANTS
 // ─────────────────────────────────────────────────────────────────────────────
-const String _kBaseUrl = "https://rentit-backend-omega.vercel.app";
+const String _kBaseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 const int _kItemsPerPage = 8;
 
 // ─────────────────────────────────────────────────────────────────────────────

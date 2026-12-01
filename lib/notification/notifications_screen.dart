@@ -63,7 +63,7 @@ class _NotificationsScreenState extends State<NotificationsScreen>
   _Filter _filter = _Filter.all;
   int? _userId;
 
-  static const String _baseUrl = "https://rentit-backend-omega.vercel.app";
+  static const String _baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // -- Lifecycle --------------------------------------------------------------
 

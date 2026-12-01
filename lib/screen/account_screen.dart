@@ -11,7 +11,7 @@ import 'package:rentit/screen/location_service.dart';
 import 'package:rentit/screen/nav/mainnavigationscreen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const String kBaseUrl = "https://rentit-backend-omega.vercel.app";
+const String kBaseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 // ─────────────────────────────────────────────
 // COLOURS
@@ -118,7 +118,7 @@ class _AccountScreenState extends State<AccountScreen> {
 
       final res = await http.get(
         Uri.parse(
-          "https://rentit-backend-omega.vercel.app/chat/list?userId=$userId",
+          "https://rentitbackend-production-5e229ee1.up.railway.app/chat/list?userId=$userId",
         ),
       );
 

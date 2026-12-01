@@ -98,7 +98,7 @@ class _MainAppState extends State<MainApp> {
       }
     } else if (uri.pathSegments.length >= 2 &&
         uri.pathSegments.first == 'property') {
-      // Handles https://rentit-backend-omega.vercel.app/property/5
+      // Handles https://rentitbackend-production-5e229ee1.up.railway.app/property/5
       id = int.tryParse(uri.pathSegments[1]);
     } else if (uri.pathSegments.length == 1) {
       // Handles fallback /5

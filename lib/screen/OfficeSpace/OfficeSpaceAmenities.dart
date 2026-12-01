@@ -5,7 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'OfficeSpacePricedetails.dart';
 
-const String API_BASE = "https://rentit-backend-omega.vercel.app";
+const String API_BASE = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 class OfficeSpaceAmenities extends StatefulWidget {
   const OfficeSpaceAmenities({super.key});

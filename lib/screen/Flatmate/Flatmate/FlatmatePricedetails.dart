@@ -42,7 +42,7 @@ class FlatmateRentScreen extends ConsumerStatefulWidget {
 
 class _FlatmateRentScreenState extends ConsumerState<FlatmateRentScreen> {
   // --- BASE URL ---------------------------------------------------------------
-  static const String baseUrl = "https://rentit-backend-omega.vercel.app";
+  static const String baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // --- CONTROLLERS ------------------------------------------------------------
   final TextEditingController rentController = TextEditingController();

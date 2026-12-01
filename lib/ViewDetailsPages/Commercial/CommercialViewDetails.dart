@@ -22,7 +22,7 @@ import 'package:url_launcher/url_launcher.dart';
 // ─────────────────────────────────────────────────────────────────────────────
 // CONSTANTS
 // ─────────────────────────────────────────────────────────────────────────────
-const String kBaseUrl = "https://rentit-backend-omega.vercel.app";
+const String kBaseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 const int kItemsPerPage = 8;
 
 // ─────────────────────────────────────────────────────────────────────────────

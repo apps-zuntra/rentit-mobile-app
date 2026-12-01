@@ -19,7 +19,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 // Constants
 // -----------------------------------------------------------------------------
 
-const String _kApiBase = "https://rentit-backend-omega.vercel.app";
+const String _kApiBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 // Colour palette
 const Color _kGreen = Color(0xFF2F4253);

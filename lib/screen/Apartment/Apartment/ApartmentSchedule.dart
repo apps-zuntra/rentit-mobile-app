@@ -40,7 +40,7 @@ class _ApartmentScheduleFormState extends ConsumerState<ApartmentScheduleForm> {
   bool dataLoading = true;
 
   // -- Config -----------------------------------------------------------------
-  final String apiBase = "https://rentit-backend-omega.vercel.app";
+  final String apiBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   late final List<String> timeOptions;
 

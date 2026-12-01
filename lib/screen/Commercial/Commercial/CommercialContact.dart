@@ -26,7 +26,7 @@ class CommercialContactDetailsScreen extends StatefulWidget {
 
 class _CommercialContactDetailsScreenState
     extends State<CommercialContactDetailsScreen> {
-  final String API_BASE = "https://rentit-backend-omega.vercel.app";
+  final String API_BASE = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // -- Controllers -------------------------------------------------------------
   late TextEditingController nameController;

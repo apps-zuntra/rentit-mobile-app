@@ -11,7 +11,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// Each screen writes its fields into [draft] via [update].
 /// Only [saveAll] (called from the final Schedule screen) hits the network.
 class FlatmateDraftProvider extends ChangeNotifier {
-  static const String _baseUrl = "https://rentit-backend-omega.vercel.app";
+  static const String _baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   final FlatmateDraft draft = FlatmateDraft();
 

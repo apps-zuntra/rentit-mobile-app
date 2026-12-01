@@ -17,7 +17,7 @@ import 'package:rentit/screen/nav/mainnavigationscreen.dart';
 import 'package:rentit/screen/visit_scheduler_screen.dart';
 
 abstract class ApiConstants {
-  static const String baseUrl = "https://rentit-backend-omega.vercel.app";
+  static const String baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 }
 
 bool _hasValidMap(Map<String, dynamic> item, String key) {
@@ -723,7 +723,7 @@ class _ShortlistCardState extends State<_ShortlistCard> {
   String _type = 'property';
   bool _loading = true;
 
-  static const _base = 'https://rentit-backend-omega.vercel.app';
+  static const _base = 'https://rentitbackend-production-5e229ee1.up.railway.app';
 
   @override
   void initState() {

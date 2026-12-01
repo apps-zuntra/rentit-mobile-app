@@ -14,7 +14,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:rentit/main/plans.dart';
 import 'package:rentit/core/image_utils.dart';
 
-const String _kApiBase = "https://rentit-backend-omega.vercel.app";
+const String _kApiBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 // ─────────────────────────────────────────────
 // PALETTE

@@ -16,7 +16,7 @@ class LocationApi {
       }
 
       final url = Uri.parse(
-        "https://rentit-backend-omega.vercel.app/user/location",
+        "https://rentitbackend-production-5e229ee1.up.railway.app/user/location",
       );
 
       print("?? CALLING API: $url");

@@ -5,7 +5,7 @@ import 'package:http/http.dart' as http;
 import 'package:rentit/feature/auth/auth_wrapper.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const String kBaseUrl = "https://rentit-backend-omega.vercel.app";
+const String kBaseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});

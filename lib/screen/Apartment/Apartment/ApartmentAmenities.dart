@@ -30,7 +30,7 @@ class ApartmentAmenitiesScreen extends StatefulWidget {
 
 class _ApartmentAmenitiesScreenState extends State<ApartmentAmenitiesScreen> {
   // -- ALL EXISTING STATE � UNTOUCHED ------------------------------------------
-  final String apiBase = "https://rentit-backend-omega.vercel.app";
+  final String apiBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   final TextEditingController secondaryNumberController =
       TextEditingController();

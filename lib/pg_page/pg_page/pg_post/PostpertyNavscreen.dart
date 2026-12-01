@@ -55,7 +55,7 @@ const Color _kProgressBg = Color(0xFFE4E9F0);
 
 class _PostPropertyScreenState extends State<PostPropertyScreen> {
   // --- Config ------------------------------------------------------------------
-  final String baseUrl = "https://rentit-backend-omega.vercel.app";
+  final String baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // --- State -------------------------------------------------------------------
   String mainType = "Residential";

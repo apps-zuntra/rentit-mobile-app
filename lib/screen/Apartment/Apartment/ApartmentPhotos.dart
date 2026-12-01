@@ -32,7 +32,7 @@ class ApartmentPhotosScreen extends StatefulWidget {
 }
 
 class _ApartmentPhotosScreenState extends State<ApartmentPhotosScreen> {
-  final String API_BASE = "https://rentit-backend-omega.vercel.app";
+  final String API_BASE = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // ? Existing images from server (URLs)
   List<String> existingImageUrls = [];

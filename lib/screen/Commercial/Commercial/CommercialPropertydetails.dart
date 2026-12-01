@@ -16,7 +16,7 @@ class CommercialPropertyDetailsScreen extends ConsumerStatefulWidget {
 
 class _CommercialPropertyDetailsScreenState
     extends ConsumerState<CommercialPropertyDetailsScreen> {
-  static const String _apiBase = "https://rentit-backend-omega.vercel.app";
+  static const String _apiBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // Form values
   final Map<String, String> _form = {

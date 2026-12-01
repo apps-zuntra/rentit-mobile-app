@@ -65,7 +65,7 @@ class _NearbyPlace {
 
 // ─── Base URL ─────────────────────────────────────────────────────────────────
 
-const _kBase = "https://rentit-backend-omega.vercel.app";
+const _kBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 // Set your Google Places API key here for real nearby results.
 // Leave empty to use the Nominatim (OpenStreetMap) free fallback.

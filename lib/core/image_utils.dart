@@ -2,7 +2,7 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 
-const String kDefaultImageBaseUrl = "https://rentit-backend-omega.vercel.app";
+const String kDefaultImageBaseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
 /// Universal image URL sanitizer and encoder
 String? sanitizeImageUrl(dynamic url, [String baseUrl = kDefaultImageBaseUrl]) {

@@ -67,7 +67,7 @@ class _PropertyDetailScreenState extends ConsumerState<PropertyDetailScreen>
   late AnimationController _fadeCtrl;
   late Animation<double> _fadeAnim;
 
-  static const _base = "https://rentit-backend-omega.vercel.app";
+  static const _base = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   @override
   void initState() {

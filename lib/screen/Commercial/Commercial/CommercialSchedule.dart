@@ -26,7 +26,7 @@ class CommercialSchedule extends ConsumerStatefulWidget {
 }
 
 class _CommercialScheduleState extends ConsumerState<CommercialSchedule> {
-  static const String _apiBase = "https://rentit-backend-omega.vercel.app";
+  static const String _apiBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   String _availability = "";
   String _startTime = "";

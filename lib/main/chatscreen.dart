@@ -31,7 +31,7 @@ class _ChatScreenState extends State<ChatScreen> {
   bool _isLoading = true;
   bool _isSending = false;
 
-  final String baseUrl = "https://rentit-backend-omega.vercel.app";
+  final String baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   @override
   void initState() {

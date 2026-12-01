@@ -32,7 +32,7 @@ class CommercialProvideRentalDetails extends ConsumerStatefulWidget {
 
 class _CommercialProvideRentalDetailsState
     extends ConsumerState<CommercialProvideRentalDetails> {
-  final String API_BASE = "https://rentit-backend-omega.vercel.app";
+  final String API_BASE = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   bool loading = false;
   bool dataLoading = true;

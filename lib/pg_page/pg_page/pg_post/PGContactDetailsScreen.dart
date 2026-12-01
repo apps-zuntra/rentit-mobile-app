@@ -29,7 +29,7 @@ class PGContactDetailsScreen extends ConsumerStatefulWidget {
 
 class _PGContactDetailsScreenState
     extends ConsumerState<PGContactDetailsScreen> {
-  final String baseUrl = "https://rentit-backend-omega.vercel.app";
+  final String baseUrl = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // -- Controllers -------------------------------------------------------------
   final nameController = TextEditingController();

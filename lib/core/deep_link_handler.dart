@@ -38,7 +38,7 @@ class _DeepLinkHandlerScreenState extends State<DeepLinkHandlerScreen> {
 
       final response = await http.get(
         Uri.parse(
-          "https://rentit-backend-omega.vercel.app/property/${widget.propertyId}",
+          "https://rentitbackend-production-5e229ee1.up.railway.app/property/${widget.propertyId}",
         ),
         headers: headers,
       );

@@ -38,7 +38,7 @@ class _PGScheduleFormState extends ConsumerState<PGScheduleForm> {
   bool isLoading = false;
   bool dataLoading = true;
 
-  String apiBase = "https://rentit-backend-omega.vercel.app";
+  String apiBase = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   late final List<String> timeOptions;
 

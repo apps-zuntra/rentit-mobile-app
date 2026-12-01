@@ -38,7 +38,7 @@ class OfficeSpaceVerify extends StatelessWidget {
     }
 
     String link =
-        "https://rentit-backend-omega.vercel.app/property/$propertyId";
+        "https://rentitbackend-production-5e229ee1.up.railway.app/property/$propertyId";
 
     await Clipboard.setData(ClipboardData(text: link));
 
@@ -66,7 +66,7 @@ class OfficeSpaceVerify extends StatelessWidget {
     }
 
     String link =
-        "https://rentit-backend-omega.vercel.app/property/$propertyId";
+        "https://rentitbackend-production-5e229ee1.up.railway.app/property/$propertyId";
 
     await Clipboard.setData(ClipboardData(text: link));
 

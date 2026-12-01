@@ -31,7 +31,7 @@ class ApartmentPropertyDetailsScreen extends ConsumerStatefulWidget {
 
 class _ApartmentPropertyDetailsScreenState
     extends ConsumerState<ApartmentPropertyDetailsScreen> {
-  final String API_BASE = "https://rentit-backend-omega.vercel.app";
+  final String API_BASE = "https://rentitbackend-production-5e229ee1.up.railway.app";
 
   // -- All existing state � untouched ------------------------------------------
   final Map<String, dynamic> formData = {
